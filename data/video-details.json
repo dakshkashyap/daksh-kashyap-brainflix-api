@@ -304,19 +304,5 @@
         "timestamp": 1701584262000
       }
     ]
-  },
-  {
-    "id": "8ab05b2a-8aca-4dbf-9f17-49fa8a001053",
-    "name": "Nigel",
-    "comment": "This is a test",
-    "likes": "0",
-    "timestamp": 1716092781088
-  },
-  {
-    "id": "61fcef99-2b41-4800-b55e-42e0e3a4ed9c",
-    "name": "Nigel",
-    "comment": "This is a test",
-    "likes": "0",
-    "timestamp": 1716092811667
   }
 ]
